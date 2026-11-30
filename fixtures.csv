@@ -1,10 +1,4 @@
 Date,Home Team,Away Team,Competition,Matchweek
-2026-11-29T12:00:00Z,Everton FC,Liverpool FC,Premier League,12
-2026-11-29T14:05:00Z,Fulham FC,AFC Bournemouth,Premier League,12
-2026-11-29T14:05:00Z,Brighton & Hove Albion FC,Newcastle United FC,Premier League,12
-2026-11-29T14:05:00Z,Sunderland AFC,Tottenham Hotspur FC,Premier League,12
-2026-11-29T14:05:00Z,Crystal Palace FC,Hull City AFC,Premier League,12
-2026-11-29T16:30:00Z,Arsenal FC,Manchester City FC,Premier League,12
 2026-12-01T20:00:00Z,Coventry City FC,Ipswich Town FC,Premier League,13
 2026-12-02T19:30:00Z,Liverpool FC,Sunderland AFC,Premier League,13
 2026-12-02T19:30:00Z,Hull City AFC,Nottingham Forest FC,Premier League,13
@@ -265,10 +259,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T15:00:00Z,Sunderland AFC,Manchester City FC,Premier League,38
 2027-05-30T15:00:00Z,Chelsea FC,Brentford FC,Premier League,38
 2027-05-30T15:00:00Z,Crystal Palace FC,Leeds United FC,Premier League,38
-2026-11-29T11:30:00Z,Udinese Calcio,ACF Fiorentina,Serie A,13
-2026-11-29T14:00:00Z,US Sassuolo Calcio,SSC Napoli,Serie A,13
-2026-11-29T17:00:00Z,AS Roma,AC Monza,Serie A,13
-2026-11-29T19:45:00Z,Como 1907,Juventus FC,Serie A,13
 2026-11-30T17:30:00Z,US Lecce,Atalanta BC,Serie A,13
 2026-11-30T19:45:00Z,Cagliari Calcio,AC Milan,Serie A,13
 2026-12-04T19:45:00Z,Bologna FC 1909,AS Roma,Serie A,14
@@ -521,9 +511,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T00:00:00Z,SSC Napoli,Atalanta BC,Serie A,38
 2027-05-30T00:00:00Z,US Lecce,Venezia FC,Serie A,38
 2027-05-30T00:00:00Z,Bologna FC 1909,Parma Calcio 1913,Serie A,38
-2026-11-29T14:00:00Z,AJ Auxerre,Olympique de Marseille,Ligue 1,12
-2026-11-29T16:15:00Z,Toulouse FC,Stade Rennais FC 1901,Ligue 1,12
-2026-11-29T19:45:00Z,Olympique Lyonnais,AS Monaco FC,Ligue 1,12
 2026-12-04T19:45:00Z,Toulouse FC,Paris Saint-Germain FC,Ligue 1,13
 2026-12-05T16:15:00Z,Lille OSC,AJ Auxerre,Ligue 1,13
 2026-12-05T19:45:00Z,AS Monaco FC,Angers SCO,Ligue 1,13
@@ -722,10 +709,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-29T00:00:00Z,Olympique Lyonnais,Paris FC,Ligue 1,34
 2027-05-29T00:00:00Z,AJ Auxerre,Le Havre AC,Ligue 1,34
 2027-05-29T00:00:00Z,RC Strasbourg Alsace,OGC Nice,Ligue 1,34
-2026-11-29T13:00:00Z,Valencia CF,CA Osasuna,La Liga,14
-2026-11-29T15:15:00Z,RC Deportivo La Coruña,FC Barcelona,La Liga,14
-2026-11-29T17:30:00Z,RC Celta de Vigo,Villarreal CF,La Liga,14
-2026-11-29T20:00:00Z,Real Sociedad de Fútbol,Sevilla FC,La Liga,14
 2026-11-30T20:00:00Z,RCD Espanyol de Barcelona,Getafe CF,La Liga,14
 2026-12-02T18:00:00Z,Real Sociedad de Fútbol,Real Madrid CF,La Liga,23
 2026-12-02T20:30:00Z,FC Barcelona,Club Atlético de Madrid,La Liga,23
@@ -968,9 +951,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés,La Liga,38
 2027-05-30T00:00:00Z,Getafe CF,FC Barcelona,La Liga,38
 2027-05-30T00:00:00Z,CA Osasuna,Valencia CF,La Liga,38
-2026-11-29T14:30:00Z,SC Freiburg,RB Leipzig,Bundesliga,11
-2026-11-29T16:30:00Z,TSG 1899 Hoffenheim,FC Augsburg,Bundesliga,11
-2026-11-29T18:30:00Z,Borussia Dortmund,Bayer 04 Leverkusen,Bundesliga,11
 2026-12-04T19:30:00Z,FC Bayern München,SC Paderborn 07,Bundesliga,12
 2026-12-05T14:30:00Z,1. FC Union Berlin,Hamburger SV,Bundesliga,12
 2026-12-05T14:30:00Z,Bayer 04 Leverkusen,Borussia Mönchengladbach,Bundesliga,12
