@@ -259,8 +259,6 @@ Date,Time,Matchweek,League,Home_Team,Away_Team,Predicted_Result,Prob_Home_Win,Pr
 2027-05-30,15:00,38,Premier League,Sunderland,Manchester City,Away Win,0.22487862,0.23055641,0.54456496
 2027-05-30,15:00,38,Premier League,Chelsea,Brentford,Away Win,0.31514895,0.24832676,0.4365242
 2027-05-30,15:00,38,Premier League,Crystal Palace,Leeds,Away Win,0.27057618,0.24178551,0.48763832
-2026-11-30,17:30,13,Serie A,Lecce,Atalanta,Away Win,0.25878313,0.2395008,0.5017161
-2026-11-30,19:45,13,Serie A,Cagliari,Milan,Away Win,0.28284135,0.24398395,0.47317472
 2026-12-04,19:45,14,Serie A,Bologna,Roma,Away Win,0.2519363,0.23783647,0.51022726
 2026-12-05,14:00,14,Serie A,Monza,Como,Away Win,0.2249877,0.23063712,0.5443752
 2026-12-05,17:00,14,Serie A,Frosinone,Inter,Away Win,0.21786976,0.22800444,0.5541258
@@ -709,7 +707,6 @@ Date,Time,Matchweek,League,Home_Team,Away_Team,Predicted_Result,Prob_Home_Win,Pr
 2027-05-29,00:00,34,Ligue 1,Lyon,Paris FC,Home Win,0.53866696,0.2359661,0.22536692
 2027-05-29,00:00,34,Ligue 1,Auxerre,Le Havre,Home Win,0.50600034,0.24218163,0.25181806
 2027-05-29,00:00,34,Ligue 1,Strasbourg,Nice,Home Win,0.56652296,0.22922601,0.20425104
-2026-11-30,20:00,14,La Liga,Espanol,Getafe,Away Win,0.311659,0.24751897,0.440822
 2026-12-02,18:00,23,La Liga,Sociedad,Real Madrid,Away Win,0.23489276,0.23371275,0.5313945
 2026-12-02,20:30,23,La Liga,Barcelona,Ath Madrid,Home Win,0.6198171,0.21362442,0.16655852
 2026-12-04,20:00,15,La Liga,Alaves,Espanol,Home Win,0.4961945,0.24365294,0.26015258
@@ -733,16 +730,16 @@ Date,Time,Matchweek,League,Home_Team,Away_Team,Predicted_Result,Prob_Home_Win,Pr
 2026-12-13,17:30,16,La Liga,Sociedad,Getafe,Away Win,0.32849002,0.24931303,0.4221969
 2026-12-13,20:00,16,La Liga,Real Madrid,Osasuna,Home Win,0.6728013,0.19524805,0.13195065
 2026-12-14,20:00,16,La Liga,Espanol,Celta,Away Win,0.30935737,0.24727085,0.44337174
-2026-12-20,00:00,17,La Liga,Athletic Club,Betis,Away Win,0.28453872,0.24424446,0.47121683
+2026-12-19,13:00,17,La Liga,Sevilla,Real Racing Club de Santander,Home Win,0.51103526,0.24124938,0.24771537
+2026-12-19,15:15,17,La Liga,Valencia,Espanol,Home Win,0.5437562,0.23495422,0.22128959
+2026-12-19,17:30,17,La Liga,Osasuna,Villarreal,Away Win,0.28694743,0.2448036,0.46824905
+2026-12-19,20:00,17,La Liga,Barcelona,Sociedad,Home Win,0.69765407,0.18563214,0.11671379
 2026-12-20,00:00,17,La Liga,Getafe,Levante,Away Win,0.32563037,0.24894366,0.42542598
-2026-12-20,00:00,17,La Liga,Alaves,Elche,Home Win,0.43143976,0.25027588,0.31828433
-2026-12-20,00:00,17,La Liga,Valencia,Espanol,Home Win,0.5437562,0.23495422,0.22128959
-2026-12-20,00:00,17,La Liga,Osasuna,Villarreal,Away Win,0.28694743,0.2448036,0.46824905
-2026-12-20,00:00,17,La Liga,Barcelona,Sociedad,Home Win,0.69765407,0.18563214,0.11671379
-2026-12-20,00:00,17,La Liga,Celta,Ath Madrid,Away Win,0.2699625,0.24144539,0.4885921
-2026-12-20,00:00,17,La Liga,Vallecano,Málaga CF,Home Win,0.60486364,0.21828733,0.17684904
-2026-12-20,00:00,17,La Liga,RC Deportivo La Coruña,Real Madrid,Away Win,0.22950704,0.23176052,0.53873247
-2026-12-20,00:00,17,La Liga,Sevilla,Real Racing Club de Santander,Home Win,0.51103526,0.24124938,0.24771537
+2026-12-20,13:00,17,La Liga,Vallecano,Málaga CF,Home Win,0.60486364,0.21828733,0.17684904
+2026-12-20,15:15,17,La Liga,Celta,Ath Madrid,Away Win,0.2699625,0.24144539,0.4885921
+2026-12-20,17:30,17,La Liga,Alaves,Elche,Home Win,0.43143976,0.25027588,0.31828433
+2026-12-20,20:00,17,La Liga,RC Deportivo La Coruña,Real Madrid,Away Win,0.22950704,0.23176052,0.53873247
+2026-12-21,20:00,17,La Liga,Athletic Club,Betis,Away Win,0.28453872,0.24424446,0.47121683
 2027-01-03,00:00,18,La Liga,Real Madrid,Getafe,Home Win,0.6241055,0.21223946,0.16365501
 2027-01-03,00:00,18,La Liga,Sociedad,Osasuna,Home Win,0.4560902,0.24853975,0.2953701
 2027-01-03,00:00,18,La Liga,Levante,Valencia,Home Win,0.45774564,0.24807845,0.2941759
