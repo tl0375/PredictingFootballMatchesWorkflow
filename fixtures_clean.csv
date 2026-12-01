@@ -259,8 +259,6 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-05-30,15:00,Sunderland,Manchester City,Premier League,38
 2027-05-30,15:00,Chelsea,Brentford,Premier League,38
 2027-05-30,15:00,Crystal Palace,Leeds,Premier League,38
-2026-11-30,17:30,Lecce,Atalanta,Serie A,13
-2026-11-30,19:45,Cagliari,Milan,Serie A,13
 2026-12-04,19:45,Bologna,Roma,Serie A,14
 2026-12-05,14:00,Monza,Como,Serie A,14
 2026-12-05,17:00,Frosinone,Inter,Serie A,14
@@ -709,7 +707,6 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-05-29,00:00,Lyon,Paris FC,Ligue 1,34
 2027-05-29,00:00,Auxerre,Le Havre,Ligue 1,34
 2027-05-29,00:00,Strasbourg,Nice,Ligue 1,34
-2026-11-30,20:00,Espanol,Getafe,La Liga,14
 2026-12-02,18:00,Sociedad,Real Madrid,La Liga,23
 2026-12-02,20:30,Barcelona,Ath Madrid,La Liga,23
 2026-12-04,20:00,Alaves,Espanol,La Liga,15
@@ -733,16 +730,16 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2026-12-13,17:30,Sociedad,Getafe,La Liga,16
 2026-12-13,20:00,Real Madrid,Osasuna,La Liga,16
 2026-12-14,20:00,Espanol,Celta,La Liga,16
-2026-12-20,00:00,Athletic Club,Betis,La Liga,17
+2026-12-19,13:00,Sevilla,Real Racing Club de Santander,La Liga,17
+2026-12-19,15:15,Valencia,Espanol,La Liga,17
+2026-12-19,17:30,Osasuna,Villarreal,La Liga,17
+2026-12-19,20:00,Barcelona,Sociedad,La Liga,17
 2026-12-20,00:00,Getafe,Levante,La Liga,17
-2026-12-20,00:00,Alaves,Elche,La Liga,17
-2026-12-20,00:00,Valencia,Espanol,La Liga,17
-2026-12-20,00:00,Osasuna,Villarreal,La Liga,17
-2026-12-20,00:00,Barcelona,Sociedad,La Liga,17
-2026-12-20,00:00,Celta,Ath Madrid,La Liga,17
-2026-12-20,00:00,Vallecano,Málaga CF,La Liga,17
-2026-12-20,00:00,RC Deportivo La Coruña,Real Madrid,La Liga,17
-2026-12-20,00:00,Sevilla,Real Racing Club de Santander,La Liga,17
+2026-12-20,13:00,Vallecano,Málaga CF,La Liga,17
+2026-12-20,15:15,Celta,Ath Madrid,La Liga,17
+2026-12-20,17:30,Alaves,Elche,La Liga,17
+2026-12-20,20:00,RC Deportivo La Coruña,Real Madrid,La Liga,17
+2026-12-21,20:00,Athletic Club,Betis,La Liga,17
 2027-01-03,00:00,Real Madrid,Getafe,La Liga,18
 2027-01-03,00:00,Sociedad,Osasuna,La Liga,18
 2027-01-03,00:00,Levante,Valencia,La Liga,18

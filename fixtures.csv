@@ -259,8 +259,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T15:00:00Z,Sunderland AFC,Manchester City FC,Premier League,38
 2027-05-30T15:00:00Z,Chelsea FC,Brentford FC,Premier League,38
 2027-05-30T15:00:00Z,Crystal Palace FC,Leeds United FC,Premier League,38
-2026-11-30T17:30:00Z,US Lecce,Atalanta BC,Serie A,13
-2026-11-30T19:45:00Z,Cagliari Calcio,AC Milan,Serie A,13
 2026-12-04T19:45:00Z,Bologna FC 1909,AS Roma,Serie A,14
 2026-12-05T14:00:00Z,AC Monza,Como 1907,Serie A,14
 2026-12-05T17:00:00Z,Frosinone Calcio,FC Internazionale Milano,Serie A,14
@@ -709,7 +707,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-29T00:00:00Z,Olympique Lyonnais,Paris FC,Ligue 1,34
 2027-05-29T00:00:00Z,AJ Auxerre,Le Havre AC,Ligue 1,34
 2027-05-29T00:00:00Z,RC Strasbourg Alsace,OGC Nice,Ligue 1,34
-2026-11-30T20:00:00Z,RCD Espanyol de Barcelona,Getafe CF,La Liga,14
 2026-12-02T18:00:00Z,Real Sociedad de Fútbol,Real Madrid CF,La Liga,23
 2026-12-02T20:30:00Z,FC Barcelona,Club Atlético de Madrid,La Liga,23
 2026-12-04T20:00:00Z,Deportivo Alavés,RCD Espanyol de Barcelona,La Liga,15
@@ -733,16 +730,16 @@ Date,Home Team,Away Team,Competition,Matchweek
 2026-12-13T17:30:00Z,Real Sociedad de Fútbol,Getafe CF,La Liga,16
 2026-12-13T20:00:00Z,Real Madrid CF,CA Osasuna,La Liga,16
 2026-12-14T20:00:00Z,RCD Espanyol de Barcelona,RC Celta de Vigo,La Liga,16
-2026-12-20T00:00:00Z,Athletic Club,Real Betis Balompié,La Liga,17
+2026-12-19T13:00:00Z,Sevilla FC,Real Racing Club de Santander,La Liga,17
+2026-12-19T15:15:00Z,Valencia CF,RCD Espanyol de Barcelona,La Liga,17
+2026-12-19T17:30:00Z,CA Osasuna,Villarreal CF,La Liga,17
+2026-12-19T20:00:00Z,FC Barcelona,Real Sociedad de Fútbol,La Liga,17
 2026-12-20T00:00:00Z,Getafe CF,Levante UD,La Liga,17
-2026-12-20T00:00:00Z,Deportivo Alavés,Elche CF,La Liga,17
-2026-12-20T00:00:00Z,Valencia CF,RCD Espanyol de Barcelona,La Liga,17
-2026-12-20T00:00:00Z,CA Osasuna,Villarreal CF,La Liga,17
-2026-12-20T00:00:00Z,FC Barcelona,Real Sociedad de Fútbol,La Liga,17
-2026-12-20T00:00:00Z,RC Celta de Vigo,Club Atlético de Madrid,La Liga,17
-2026-12-20T00:00:00Z,Rayo Vallecano de Madrid,Málaga CF,La Liga,17
-2026-12-20T00:00:00Z,RC Deportivo La Coruña,Real Madrid CF,La Liga,17
-2026-12-20T00:00:00Z,Sevilla FC,Real Racing Club de Santander,La Liga,17
+2026-12-20T13:00:00Z,Rayo Vallecano de Madrid,Málaga CF,La Liga,17
+2026-12-20T15:15:00Z,RC Celta de Vigo,Club Atlético de Madrid,La Liga,17
+2026-12-20T17:30:00Z,Deportivo Alavés,Elche CF,La Liga,17
+2026-12-20T20:00:00Z,RC Deportivo La Coruña,Real Madrid CF,La Liga,17
+2026-12-21T20:00:00Z,Athletic Club,Real Betis Balompié,La Liga,17
 2027-01-03T00:00:00Z,Real Madrid CF,Getafe CF,La Liga,18
 2027-01-03T00:00:00Z,Real Sociedad de Fútbol,CA Osasuna,La Liga,18
 2027-01-03T00:00:00Z,Levante UD,Valencia CF,La Liga,18
