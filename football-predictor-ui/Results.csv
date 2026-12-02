@@ -1,5 +1,4 @@
 Date,Time,Matchweek,League,Home_Team,Away_Team,Predicted_Result,Prob_Home_Win,Prob_Draw,Prob_Away_Win
-2026-12-01,20:00,13,Premier League,Coventry City FC,Ipswich,Home Win,0.4891868,0.24416313,0.26665014
 2026-12-02,19:30,13,Premier League,Liverpool,Sunderland,Home Win,0.5406766,0.23559181,0.22373158
 2026-12-02,19:30,13,Premier League,Hull City AFC,Nott'm Forest,Away Win,0.27381542,0.24228178,0.4839028
 2026-12-02,19:30,13,Premier League,Chelsea,Crystal Palace,Home Win,0.45768163,0.24836257,0.2939558
@@ -707,7 +706,6 @@ Date,Time,Matchweek,League,Home_Team,Away_Team,Predicted_Result,Prob_Home_Win,Pr
 2027-05-29,00:00,34,Ligue 1,Lyon,Paris FC,Home Win,0.53866696,0.2359661,0.22536692
 2027-05-29,00:00,34,Ligue 1,Auxerre,Le Havre,Home Win,0.50600034,0.24218163,0.25181806
 2027-05-29,00:00,34,Ligue 1,Strasbourg,Nice,Home Win,0.56652296,0.22922601,0.20425104
-2026-12-02,18:00,23,La Liga,Sociedad,Real Madrid,Away Win,0.23489276,0.23371275,0.5313945
 2026-12-02,20:30,23,La Liga,Barcelona,Ath Madrid,Home Win,0.6198171,0.21362442,0.16655852
 2026-12-04,20:00,15,La Liga,Alaves,Espanol,Home Win,0.4961945,0.24365294,0.26015258
 2026-12-05,13:00,15,La Liga,Real Racing Club de Santander,RC Deportivo La Coruña,Home Win,0.38657972,0.25162578,0.3617944
