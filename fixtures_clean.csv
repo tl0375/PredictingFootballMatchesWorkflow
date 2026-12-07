@@ -1,7 +1,4 @@
 Date,Time,Home_Team,Away_Team,Competition,Matchweek
-2026-12-06,14:00,Newcastle,Sunderland,Premier League,14
-2026-12-06,14:00,Everton,Fulham,Premier League,14
-2026-12-06,16:30,Tottenham,Arsenal,Premier League,14
 2026-12-12,15:00,Ipswich,Newcastle,Premier League,15
 2026-12-12,15:00,Liverpool,Leeds,Premier League,15
 2026-12-12,15:00,Fulham,Brentford,Premier League,15
@@ -242,10 +239,6 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-05-30,15:00,Sunderland,Manchester City,Premier League,38
 2027-05-30,15:00,Chelsea,Brentford,Premier League,38
 2027-05-30,15:00,Crystal Palace,Leeds,Premier League,38
-2026-12-06,11:30,Genoa,Torino,Serie A,14
-2026-12-06,14:00,Lazio,Atalanta,Serie A,14
-2026-12-06,17:00,Juventus,Udinese,Serie A,14
-2026-12-06,19:45,Milan,Parma,Serie A,14
 2026-12-07,17:30,Venezia,Sassuolo,Serie A,14
 2026-12-07,19:45,Fiorentina,Cagliari,Serie A,14
 2026-12-11,19:45,Udinese,Frosinone,Serie A,15
@@ -488,9 +481,6 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-05-30,00:00,Napoli,Atalanta,Serie A,38
 2027-05-30,00:00,Lecce,Venezia,Serie A,38
 2027-05-30,00:00,Bologna,Parma,Serie A,38
-2026-12-06,14:00,Troyes,Lyon,Ligue 1,13
-2026-12-06,16:15,Rennes,Brest,Ligue 1,13
-2026-12-06,19:45,Marseille,Nice,Ligue 1,13
 2026-12-11,19:45,Auxerre,Toulouse,Ligue 1,14
 2026-12-12,16:15,Paris SG,Paris FC,Ligue 1,14
 2026-12-12,19:45,Nice,Lens,Ligue 1,14
@@ -680,10 +670,6 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-05-29,00:00,Lyon,Paris FC,Ligue 1,34
 2027-05-29,00:00,Auxerre,Le Havre,Ligue 1,34
 2027-05-29,00:00,Strasbourg,Nice,Ligue 1,34
-2026-12-06,13:00,Osasuna,Elche,La Liga,15
-2026-12-06,15:15,Athletic Club,Real Madrid,La Liga,15
-2026-12-06,17:30,Getafe,Valencia,La Liga,15
-2026-12-06,20:00,Ath Madrid,Betis,La Liga,15
 2026-12-07,20:00,Sevilla,Málaga CF,La Liga,15
 2026-12-09,19:00,Vallecano,Athletic Club,La Liga,8
 2026-12-11,20:00,Elche,Sevilla,La Liga,16
@@ -914,8 +900,6 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-05-30,00:00,Espanol,Alaves,La Liga,38
 2027-05-30,00:00,Getafe,Barcelona,La Liga,38
 2027-05-30,00:00,Osasuna,Valencia,La Liga,38
-2026-12-06,14:30,Schalke 04,Dortmund,Bundesliga,12
-2026-12-06,16:30,SV 07 Elversberg,Stuttgart,Bundesliga,12
 2026-12-11,19:30,Hamburg,Schalke 04,Bundesliga,13
 2026-12-12,14:30,Paderborn,SV 07 Elversberg,Bundesliga,13
 2026-12-12,14:30,Stuttgart,Union Berlin,Bundesliga,13
