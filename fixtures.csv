@@ -1,8 +1,4 @@
 Date,Home Team,Away Team,Competition,Matchweek
-2026-12-12T15:00:00Z,Ipswich Town FC,Newcastle United FC,Premier League,15
-2026-12-12T15:00:00Z,Liverpool FC,Leeds United FC,Premier League,15
-2026-12-12T15:00:00Z,Fulham FC,Brentford FC,Premier League,15
-2026-12-12T17:30:00Z,Manchester City FC,Chelsea FC,Premier League,15
 2026-12-13T14:00:00Z,Sunderland AFC,Nottingham Forest FC,Premier League,15
 2026-12-13T14:00:00Z,Brighton & Hove Albion FC,Everton FC,Premier League,15
 2026-12-13T14:00:00Z,Arsenal FC,AFC Bournemouth,Premier League,15
@@ -239,10 +235,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T15:00:00Z,Sunderland AFC,Manchester City FC,Premier League,38
 2027-05-30T15:00:00Z,Chelsea FC,Brentford FC,Premier League,38
 2027-05-30T15:00:00Z,Crystal Palace FC,Leeds United FC,Premier League,38
-2026-12-11T19:45:00Z,Udinese Calcio,Frosinone Calcio,Serie A,15
-2026-12-12T14:00:00Z,Cagliari Calcio,Venezia FC,Serie A,15
-2026-12-12T17:00:00Z,US Lecce,US Sassuolo Calcio,Serie A,15
-2026-12-12T19:45:00Z,Como 1907,Bologna FC 1909,Serie A,15
 2026-12-13T11:30:00Z,SS Lazio,AS Roma,Serie A,15
 2026-12-13T14:00:00Z,FC Internazionale Milano,Torino FC,Serie A,15
 2026-12-13T17:00:00Z,Parma Calcio 1913,ACF Fiorentina,Serie A,15
@@ -668,10 +660,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-29T00:00:00Z,Olympique Lyonnais,Paris FC,Ligue 1,34
 2027-05-29T00:00:00Z,AJ Auxerre,Le Havre AC,Ligue 1,34
 2027-05-29T00:00:00Z,RC Strasbourg Alsace,OGC Nice,Ligue 1,34
-2026-12-11T20:00:00Z,Elche CF,Sevilla FC,La Liga,16
-2026-12-12T15:15:00Z,Villarreal CF,Rayo Vallecano de Madrid,La Liga,16
-2026-12-12T17:30:00Z,Málaga CF,FC Barcelona,La Liga,16
-2026-12-12T20:00:00Z,Real Betis Balompié,Real Racing Club de Santander,La Liga,16
 2026-12-13T13:00:00Z,Club Atlético de Madrid,Valencia CF,La Liga,16
 2026-12-13T15:15:00Z,RC Deportivo La Coruña,Athletic Club,La Liga,16
 2026-12-13T17:30:00Z,Real Sociedad de Fútbol,Getafe CF,La Liga,16
@@ -895,11 +883,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés,La Liga,38
 2027-05-30T00:00:00Z,Getafe CF,FC Barcelona,La Liga,38
 2027-05-30T00:00:00Z,CA Osasuna,Valencia CF,La Liga,38
-2026-12-12T14:30:00Z,SC Paderborn 07,SV 07 Elversberg,Bundesliga,13
-2026-12-12T14:30:00Z,VfB Stuttgart,1. FC Union Berlin,Bundesliga,13
-2026-12-12T14:30:00Z,Borussia Dortmund,FC Augsburg,Bundesliga,13
-2026-12-12T14:30:00Z,1. FC Köln,RB Leipzig,Bundesliga,13
-2026-12-12T17:30:00Z,Borussia Mönchengladbach,Eintracht Frankfurt,Bundesliga,13
 2026-12-13T14:30:00Z,1. FSV Mainz 05,SC Freiburg,Bundesliga,13
 2026-12-13T16:30:00Z,TSG 1899 Hoffenheim,FC Bayern München,Bundesliga,13
 2026-12-13T18:30:00Z,SV Werder Bremen,Bayer 04 Leverkusen,Bundesliga,13
