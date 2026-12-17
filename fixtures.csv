@@ -269,26 +269,26 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-01-10T19:45:00Z,FC Internazionale Milano,Juventus FC,Serie A,19
 2027-01-11T17:30:00Z,Cagliari Calcio,US Sassuolo Calcio,Serie A,19
 2027-01-11T19:45:00Z,Udinese Calcio,SSC Napoli,Serie A,19
-2027-01-17T00:00:00Z,AC Milan,Torino FC,Serie A,20
-2027-01-17T00:00:00Z,Parma Calcio 1913,FC Internazionale Milano,Serie A,20
-2027-01-17T00:00:00Z,Juventus FC,Genoa CFC,Serie A,20
-2027-01-17T00:00:00Z,US Lecce,Udinese Calcio,Serie A,20
-2027-01-17T00:00:00Z,Cagliari Calcio,Como 1907,Serie A,20
-2027-01-17T00:00:00Z,US Sassuolo Calcio,AC Monza,Serie A,20
-2027-01-17T00:00:00Z,SSC Napoli,ACF Fiorentina,Serie A,20
-2027-01-17T00:00:00Z,SS Lazio,Bologna FC 1909,Serie A,20
-2027-01-17T00:00:00Z,Venezia FC,Frosinone Calcio,Serie A,20
-2027-01-17T00:00:00Z,Atalanta BC,AS Roma,Serie A,20
-2027-01-24T00:00:00Z,US Lecce,Torino FC,Serie A,21
-2027-01-24T00:00:00Z,Juventus FC,Cagliari Calcio,Serie A,21
-2027-01-24T00:00:00Z,FC Internazionale Milano,Venezia FC,Serie A,21
-2027-01-24T00:00:00Z,ACF Fiorentina,US Sassuolo Calcio,Serie A,21
-2027-01-24T00:00:00Z,Frosinone Calcio,AC Milan,Serie A,21
-2027-01-24T00:00:00Z,AS Roma,Udinese Calcio,Serie A,21
-2027-01-24T00:00:00Z,Bologna FC 1909,Atalanta BC,Serie A,21
-2027-01-24T00:00:00Z,Genoa CFC,Parma Calcio 1913,Serie A,21
-2027-01-24T00:00:00Z,Como 1907,SSC Napoli,Serie A,21
-2027-01-24T00:00:00Z,AC Monza,SS Lazio,Serie A,21
+2027-01-15T17:30:00Z,Parma Calcio 1913,FC Internazionale Milano,Serie A,20
+2027-01-15T19:45:00Z,Atalanta BC,AS Roma,Serie A,20
+2027-01-16T14:00:00Z,Cagliari Calcio,Como 1907,Serie A,20
+2027-01-16T17:00:00Z,SS Lazio,Bologna FC 1909,Serie A,20
+2027-01-16T19:45:00Z,SSC Napoli,ACF Fiorentina,Serie A,20
+2027-01-17T11:30:00Z,US Lecce,Udinese Calcio,Serie A,20
+2027-01-17T14:00:00Z,US Sassuolo Calcio,AC Monza,Serie A,20
+2027-01-17T17:00:00Z,AC Milan,Torino FC,Serie A,20
+2027-01-17T19:45:00Z,Juventus FC,Genoa CFC,Serie A,20
+2027-01-18T19:45:00Z,Venezia FC,Frosinone Calcio,Serie A,20
+2027-01-22T19:45:00Z,Bologna FC 1909,Atalanta BC,Serie A,21
+2027-01-23T14:00:00Z,US Lecce,Torino FC,Serie A,21
+2027-01-23T14:00:00Z,Genoa CFC,Parma Calcio 1913,Serie A,21
+2027-01-23T17:00:00Z,FC Internazionale Milano,Venezia FC,Serie A,21
+2027-01-23T19:45:00Z,AS Roma,Udinese Calcio,Serie A,21
+2027-01-24T11:30:00Z,ACF Fiorentina,US Sassuolo Calcio,Serie A,21
+2027-01-24T14:00:00Z,Como 1907,SSC Napoli,Serie A,21
+2027-01-24T17:00:00Z,Frosinone Calcio,AC Milan,Serie A,21
+2027-01-24T19:45:00Z,Juventus FC,Cagliari Calcio,Serie A,21
+2027-01-25T19:45:00Z,AC Monza,SS Lazio,Serie A,21
 2027-01-31T00:00:00Z,AC Milan,Juventus FC,Serie A,22
 2027-01-31T00:00:00Z,AC Monza,AS Roma,Serie A,22
 2027-01-31T00:00:00Z,Torino FC,Frosinone Calcio,Serie A,22
@@ -659,16 +659,16 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-01-03T17:30:00Z,Málaga CF,Elche CF,La Liga,18
 2027-01-03T20:00:00Z,RC Celta de Vigo,RC Deportivo La Coruña,La Liga,18
 2027-01-04T20:00:00Z,Real Betis Balompié,Deportivo Alavés,La Liga,18
-2027-01-10T00:00:00Z,Athletic Club,Villarreal CF,La Liga,19
-2027-01-10T00:00:00Z,Elche CF,Getafe CF,La Liga,19
-2027-01-10T00:00:00Z,Real Madrid CF,Levante UD,La Liga,19
-2027-01-10T00:00:00Z,CA Osasuna,FC Barcelona,La Liga,19
-2027-01-10T00:00:00Z,RC Deportivo La Coruña,Rayo Vallecano de Madrid,La Liga,19
-2027-01-10T00:00:00Z,Club Atlético de Madrid,Real Racing Club de Santander,La Liga,19
-2027-01-10T00:00:00Z,Deportivo Alavés,Real Sociedad de Fútbol,La Liga,19
-2027-01-10T00:00:00Z,Sevilla FC,RC Celta de Vigo,La Liga,19
-2027-01-10T00:00:00Z,RCD Espanyol de Barcelona,Real Betis Balompié,La Liga,19
-2027-01-10T00:00:00Z,Valencia CF,Málaga CF,La Liga,19
+2027-01-08T20:00:00Z,Elche CF,Getafe CF,La Liga,19
+2027-01-09T13:00:00Z,Club Atlético de Madrid,Real Racing Club de Santander,La Liga,19
+2027-01-09T15:15:00Z,RC Deportivo La Coruña,Rayo Vallecano de Madrid,La Liga,19
+2027-01-09T17:30:00Z,Valencia CF,Málaga CF,La Liga,19
+2027-01-09T20:00:00Z,Real Madrid CF,Levante UD,La Liga,19
+2027-01-10T13:00:00Z,Deportivo Alavés,Real Sociedad de Fútbol,La Liga,19
+2027-01-10T15:15:00Z,RCD Espanyol de Barcelona,Real Betis Balompié,La Liga,19
+2027-01-10T17:30:00Z,Athletic Club,Villarreal CF,La Liga,19
+2027-01-10T20:00:00Z,CA Osasuna,FC Barcelona,La Liga,19
+2027-01-11T20:00:00Z,Sevilla FC,RC Celta de Vigo,La Liga,19
 2027-01-17T00:00:00Z,Málaga CF,Real Madrid CF,La Liga,20
 2027-01-17T00:00:00Z,FC Barcelona,Elche CF,La Liga,20
 2027-01-17T00:00:00Z,Villarreal CF,Deportivo Alavés,La Liga,20
