@@ -229,8 +229,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T15:00:00Z,Sunderland AFC,Manchester City FC,Premier League,38
 2027-05-30T15:00:00Z,Chelsea FC,Brentford FC,Premier League,38
 2027-05-30T15:00:00Z,Crystal Palace FC,Leeds United FC,Premier League,38
-2026-12-18T17:30:00Z,Frosinone Calcio,SS Lazio,Serie A,16
-2026-12-18T19:45:00Z,US Lecce,FC Internazionale Milano,Serie A,16
 2026-12-19T14:00:00Z,US Sassuolo Calcio,Parma Calcio 1913,Serie A,16
 2026-12-19T17:00:00Z,AC Milan,Como 1907,Serie A,16
 2026-12-19T19:45:00Z,AS Roma,Juventus FC,Serie A,16
@@ -857,7 +855,6 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-05-30T00:00:00Z,RCD Espanyol de Barcelona,Deportivo Alavés,La Liga,38
 2027-05-30T00:00:00Z,Getafe CF,FC Barcelona,La Liga,38
 2027-05-30T00:00:00Z,CA Osasuna,Valencia CF,La Liga,38
-2026-12-18T19:30:00Z,FC Bayern München,SV Werder Bremen,Bundesliga,14
 2026-12-19T14:30:00Z,SV 07 Elversberg,Hamburger SV,Bundesliga,14
 2026-12-19T14:30:00Z,Bayer 04 Leverkusen,Eintracht Frankfurt,Bundesliga,14
 2026-12-19T14:30:00Z,1. FSV Mainz 05,1. FC Köln,Bundesliga,14
@@ -902,42 +899,42 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-01-24T14:30:00Z,Eintracht Frankfurt,1. FC Union Berlin,Bundesliga,18
 2027-01-24T16:30:00Z,Bayer 04 Leverkusen,SV 07 Elversberg,Bundesliga,18
 2027-01-24T18:30:00Z,TSG 1899 Hoffenheim,1. FC Köln,Bundesliga,18
-2027-01-30T00:00:00Z,SV 07 Elversberg,Borussia Mönchengladbach,Bundesliga,19
-2027-01-30T00:00:00Z,FC Augsburg,Eintracht Frankfurt,Bundesliga,19
-2027-01-30T00:00:00Z,1. FSV Mainz 05,Hamburger SV,Bundesliga,19
-2027-01-30T00:00:00Z,RB Leipzig,SV Werder Bremen,Bundesliga,19
-2027-01-30T00:00:00Z,1. FC Köln,VfB Stuttgart,Bundesliga,19
-2027-01-30T00:00:00Z,1. FC Union Berlin,Bayer 04 Leverkusen,Bundesliga,19
-2027-01-30T00:00:00Z,SC Freiburg,SC Paderborn 07,Bundesliga,19
-2027-01-30T00:00:00Z,Borussia Dortmund,TSG 1899 Hoffenheim,Bundesliga,19
-2027-01-30T00:00:00Z,FC Bayern München,FC Schalke 04,Bundesliga,19
-2027-02-06T00:00:00Z,Eintracht Frankfurt,1. FSV Mainz 05,Bundesliga,20
-2027-02-06T00:00:00Z,Borussia Mönchengladbach,SC Freiburg,Bundesliga,20
-2027-02-06T00:00:00Z,FC Schalke 04,1. FC Union Berlin,Bundesliga,20
-2027-02-06T00:00:00Z,Hamburger SV,RB Leipzig,Bundesliga,20
-2027-02-06T00:00:00Z,Bayer 04 Leverkusen,FC Augsburg,Bundesliga,20
-2027-02-06T00:00:00Z,SV Werder Bremen,1. FC Köln,Bundesliga,20
-2027-02-06T00:00:00Z,VfB Stuttgart,TSG 1899 Hoffenheim,Bundesliga,20
-2027-02-06T00:00:00Z,FC Bayern München,SV 07 Elversberg,Bundesliga,20
-2027-02-06T00:00:00Z,SC Paderborn 07,Borussia Dortmund,Bundesliga,20
-2027-02-13T00:00:00Z,1. FC Köln,Hamburger SV,Bundesliga,21
-2027-02-13T00:00:00Z,1. FSV Mainz 05,Borussia Mönchengladbach,Bundesliga,21
-2027-02-13T00:00:00Z,1. FC Union Berlin,FC Bayern München,Bundesliga,21
-2027-02-13T00:00:00Z,SV 07 Elversberg,FC Schalke 04,Bundesliga,21
-2027-02-13T00:00:00Z,Borussia Dortmund,VfB Stuttgart,Bundesliga,21
-2027-02-13T00:00:00Z,TSG 1899 Hoffenheim,SC Paderborn 07,Bundesliga,21
-2027-02-13T00:00:00Z,SC Freiburg,Eintracht Frankfurt,Bundesliga,21
-2027-02-13T00:00:00Z,FC Augsburg,SV Werder Bremen,Bundesliga,21
-2027-02-13T00:00:00Z,RB Leipzig,Bayer 04 Leverkusen,Bundesliga,21
-2027-02-20T00:00:00Z,FC Schalke 04,SC Freiburg,Bundesliga,22
-2027-02-20T00:00:00Z,VfB Stuttgart,SC Paderborn 07,Bundesliga,22
-2027-02-20T00:00:00Z,Borussia Mönchengladbach,1. FC Köln,Bundesliga,22
-2027-02-20T00:00:00Z,SV Werder Bremen,Borussia Dortmund,Bundesliga,22
-2027-02-20T00:00:00Z,Hamburger SV,TSG 1899 Hoffenheim,Bundesliga,22
-2027-02-20T00:00:00Z,Bayer 04 Leverkusen,1. FSV Mainz 05,Bundesliga,22
-2027-02-20T00:00:00Z,Eintracht Frankfurt,RB Leipzig,Bundesliga,22
-2027-02-20T00:00:00Z,FC Bayern München,FC Augsburg,Bundesliga,22
-2027-02-20T00:00:00Z,SV 07 Elversberg,1. FC Union Berlin,Bundesliga,22
+2027-01-29T19:30:00Z,FC Augsburg,Eintracht Frankfurt,Bundesliga,19
+2027-01-30T14:30:00Z,SV 07 Elversberg,Borussia Mönchengladbach,Bundesliga,19
+2027-01-30T14:30:00Z,1. FSV Mainz 05,Hamburger SV,Bundesliga,19
+2027-01-30T14:30:00Z,RB Leipzig,SV Werder Bremen,Bundesliga,19
+2027-01-30T14:30:00Z,SC Freiburg,SC Paderborn 07,Bundesliga,19
+2027-01-30T17:30:00Z,FC Bayern München,FC Schalke 04,Bundesliga,19
+2027-01-31T14:30:00Z,1. FC Union Berlin,Bayer 04 Leverkusen,Bundesliga,19
+2027-01-31T16:30:00Z,Borussia Dortmund,TSG 1899 Hoffenheim,Bundesliga,19
+2027-01-31T18:30:00Z,1. FC Köln,VfB Stuttgart,Bundesliga,19
+2027-02-05T19:30:00Z,SV Werder Bremen,1. FC Köln,Bundesliga,20
+2027-02-06T14:30:00Z,Eintracht Frankfurt,1. FSV Mainz 05,Bundesliga,20
+2027-02-06T14:30:00Z,Borussia Mönchengladbach,SC Freiburg,Bundesliga,20
+2027-02-06T14:30:00Z,FC Schalke 04,1. FC Union Berlin,Bundesliga,20
+2027-02-06T14:30:00Z,Bayer 04 Leverkusen,FC Augsburg,Bundesliga,20
+2027-02-06T14:30:00Z,VfB Stuttgart,TSG 1899 Hoffenheim,Bundesliga,20
+2027-02-06T17:30:00Z,Hamburger SV,RB Leipzig,Bundesliga,20
+2027-02-07T14:30:00Z,FC Bayern München,SV 07 Elversberg,Bundesliga,20
+2027-02-07T16:30:00Z,SC Paderborn 07,Borussia Dortmund,Bundesliga,20
+2027-02-12T19:30:00Z,SV 07 Elversberg,FC Schalke 04,Bundesliga,21
+2027-02-13T14:30:00Z,1. FSV Mainz 05,Borussia Mönchengladbach,Bundesliga,21
+2027-02-13T14:30:00Z,1. FC Union Berlin,FC Bayern München,Bundesliga,21
+2027-02-13T14:30:00Z,Borussia Dortmund,VfB Stuttgart,Bundesliga,21
+2027-02-13T14:30:00Z,TSG 1899 Hoffenheim,SC Paderborn 07,Bundesliga,21
+2027-02-13T14:30:00Z,RB Leipzig,Bayer 04 Leverkusen,Bundesliga,21
+2027-02-13T17:30:00Z,1. FC Köln,Hamburger SV,Bundesliga,21
+2027-02-14T14:30:00Z,FC Augsburg,SV Werder Bremen,Bundesliga,21
+2027-02-14T16:30:00Z,SC Freiburg,Eintracht Frankfurt,Bundesliga,21
+2027-02-19T19:30:00Z,FC Schalke 04,SC Freiburg,Bundesliga,22
+2027-02-20T14:30:00Z,VfB Stuttgart,SC Paderborn 07,Bundesliga,22
+2027-02-20T14:30:00Z,SV Werder Bremen,Borussia Dortmund,Bundesliga,22
+2027-02-20T14:30:00Z,FC Bayern München,FC Augsburg,Bundesliga,22
+2027-02-20T14:30:00Z,SV 07 Elversberg,1. FC Union Berlin,Bundesliga,22
+2027-02-20T17:30:00Z,Eintracht Frankfurt,RB Leipzig,Bundesliga,22
+2027-02-21T14:30:00Z,Borussia Mönchengladbach,1. FC Köln,Bundesliga,22
+2027-02-21T16:30:00Z,Hamburger SV,TSG 1899 Hoffenheim,Bundesliga,22
+2027-02-21T18:30:00Z,Bayer 04 Leverkusen,1. FSV Mainz 05,Bundesliga,22
 2027-02-27T00:00:00Z,VfB Stuttgart,Hamburger SV,Bundesliga,23
 2027-02-27T00:00:00Z,1. FC Köln,Eintracht Frankfurt,Bundesliga,23
 2027-02-27T00:00:00Z,SC Freiburg,Bayer 04 Leverkusen,Bundesliga,23
