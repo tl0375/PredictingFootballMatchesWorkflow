@@ -69,46 +69,46 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-01-31T14:00:00Z,AFC Bournemouth,Fulham FC,Premier League,23
 2027-01-31T16:30:00Z,Manchester City FC,Arsenal FC,Premier League,23
 2027-02-01T20:00:00Z,Brentford FC,Manchester United FC,Premier League,23
-2027-02-06T15:00:00Z,Arsenal FC,Liverpool FC,Premier League,24
+2027-02-05T20:00:00Z,Leeds United FC,AFC Bournemouth,Premier League,24
+2027-02-06T12:30:00Z,Ipswich Town FC,Tottenham Hotspur FC,Premier League,24
 2027-02-06T15:00:00Z,Brighton & Hove Albion FC,Hull City AFC,Premier League,24
 2027-02-06T15:00:00Z,Sunderland AFC,Aston Villa FC,Premier League,24
 2027-02-06T15:00:00Z,Crystal Palace FC,Coventry City FC,Premier League,24
-2027-02-06T15:00:00Z,Ipswich Town FC,Tottenham Hotspur FC,Premier League,24
-2027-02-06T15:00:00Z,Everton FC,Newcastle United FC,Premier League,24
-2027-02-06T15:00:00Z,Fulham FC,Manchester City FC,Premier League,24
-2027-02-06T15:00:00Z,Leeds United FC,AFC Bournemouth,Premier League,24
-2027-02-06T15:00:00Z,Manchester United FC,Chelsea FC,Premier League,24
 2027-02-06T15:00:00Z,Nottingham Forest FC,Brentford FC,Premier League,24
-2027-02-10T20:00:00Z,Everton FC,Leeds United FC,Premier League,25
-2027-02-10T20:00:00Z,Coventry City FC,Liverpool FC,Premier League,25
-2027-02-10T20:00:00Z,Hull City AFC,Sunderland AFC,Premier League,25
-2027-02-10T20:00:00Z,Aston Villa FC,AFC Bournemouth,Premier League,25
-2027-02-10T20:00:00Z,Crystal Palace FC,Brentford FC,Premier League,25
-2027-02-10T20:00:00Z,Newcastle United FC,Chelsea FC,Premier League,25
-2027-02-10T20:00:00Z,Fulham FC,Nottingham Forest FC,Premier League,25
-2027-02-10T20:00:00Z,Tottenham Hotspur FC,Manchester City FC,Premier League,25
-2027-02-10T20:00:00Z,Manchester United FC,Brighton & Hove Albion FC,Premier League,25
-2027-02-10T20:00:00Z,Ipswich Town FC,Arsenal FC,Premier League,25
-2027-02-20T15:00:00Z,Manchester City FC,Newcastle United FC,Premier League,26
+2027-02-06T17:30:00Z,Manchester United FC,Chelsea FC,Premier League,24
+2027-02-07T14:00:00Z,Everton FC,Newcastle United FC,Premier League,24
+2027-02-07T14:00:00Z,Fulham FC,Manchester City FC,Premier League,24
+2027-02-07T16:30:00Z,Arsenal FC,Liverpool FC,Premier League,24
+2027-02-09T19:30:00Z,Hull City AFC,Sunderland AFC,Premier League,25
+2027-02-09T19:30:00Z,Aston Villa FC,AFC Bournemouth,Premier League,25
+2027-02-09T19:30:00Z,Crystal Palace FC,Brentford FC,Premier League,25
+2027-02-09T20:15:00Z,Manchester United FC,Brighton & Hove Albion FC,Premier League,25
+2027-02-10T19:30:00Z,Everton FC,Leeds United FC,Premier League,25
+2027-02-10T19:30:00Z,Coventry City FC,Liverpool FC,Premier League,25
+2027-02-10T19:30:00Z,Newcastle United FC,Chelsea FC,Premier League,25
+2027-02-10T19:30:00Z,Fulham FC,Nottingham Forest FC,Premier League,25
+2027-02-10T20:15:00Z,Tottenham Hotspur FC,Manchester City FC,Premier League,25
+2027-02-11T20:00:00Z,Ipswich Town FC,Arsenal FC,Premier League,25
+2027-02-20T12:30:00Z,Arsenal FC,Fulham FC,Premier League,26
 2027-02-20T15:00:00Z,AFC Bournemouth,Crystal Palace FC,Premier League,26
 2027-02-20T15:00:00Z,Brentford FC,Coventry City FC,Premier League,26
 2027-02-20T15:00:00Z,Chelsea FC,Ipswich Town FC,Premier League,26
-2027-02-20T15:00:00Z,Liverpool FC,Hull City AFC,Premier League,26
-2027-02-20T15:00:00Z,Arsenal FC,Fulham FC,Premier League,26
-2027-02-20T15:00:00Z,Nottingham Forest FC,Manchester United FC,Premier League,26
-2027-02-20T15:00:00Z,Brighton & Hove Albion FC,Tottenham Hotspur FC,Premier League,26
 2027-02-20T15:00:00Z,Sunderland AFC,Everton FC,Premier League,26
 2027-02-20T15:00:00Z,Leeds United FC,Aston Villa FC,Premier League,26
+2027-02-20T17:30:00Z,Manchester City FC,Newcastle United FC,Premier League,26
+2027-02-21T14:00:00Z,Liverpool FC,Hull City AFC,Premier League,26
+2027-02-21T16:30:00Z,Nottingham Forest FC,Manchester United FC,Premier League,26
+2027-02-22T20:00:00Z,Brighton & Hove Albion FC,Tottenham Hotspur FC,Premier League,26
+2027-02-26T20:00:00Z,Fulham FC,Leeds United FC,Premier League,27
+2027-02-27T12:30:00Z,Hull City AFC,Manchester City FC,Premier League,27
 2027-02-27T15:00:00Z,Crystal Palace FC,Sunderland AFC,Premier League,27
-2027-02-27T15:00:00Z,Manchester United FC,Arsenal FC,Premier League,27
 2027-02-27T15:00:00Z,Ipswich Town FC,Brighton & Hove Albion FC,Premier League,27
 2027-02-27T15:00:00Z,Coventry City FC,AFC Bournemouth,Premier League,27
 2027-02-27T15:00:00Z,Everton FC,Nottingham Forest FC,Premier League,27
-2027-02-27T15:00:00Z,Fulham FC,Leeds United FC,Premier League,27
-2027-02-27T15:00:00Z,Aston Villa FC,Chelsea FC,Premier League,27
-2027-02-27T15:00:00Z,Tottenham Hotspur FC,Liverpool FC,Premier League,27
 2027-02-27T15:00:00Z,Newcastle United FC,Brentford FC,Premier League,27
-2027-02-27T15:00:00Z,Hull City AFC,Manchester City FC,Premier League,27
+2027-02-27T17:30:00Z,Tottenham Hotspur FC,Liverpool FC,Premier League,27
+2027-02-28T14:00:00Z,Aston Villa FC,Chelsea FC,Premier League,27
+2027-02-28T16:30:00Z,Manchester United FC,Arsenal FC,Premier League,27
 2027-03-03T20:00:00Z,Nottingham Forest FC,Newcastle United FC,Premier League,28
 2027-03-03T20:00:00Z,AFC Bournemouth,Tottenham Hotspur FC,Premier League,28
 2027-03-03T20:00:00Z,Manchester City FC,Everton FC,Premier League,28
@@ -261,10 +261,10 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-01-18T19:45:00Z,Venezia FC,Frosinone Calcio,Serie A,20
 2027-01-22T19:45:00Z,Bologna FC 1909,Atalanta BC,Serie A,21
 2027-01-23T14:00:00Z,US Lecce,Torino FC,Serie A,21
-2027-01-23T14:00:00Z,Genoa CFC,Parma Calcio 1913,Serie A,21
+2027-01-23T14:00:00Z,ACF Fiorentina,US Sassuolo Calcio,Serie A,21
 2027-01-23T17:00:00Z,FC Internazionale Milano,Venezia FC,Serie A,21
 2027-01-23T19:45:00Z,AS Roma,Udinese Calcio,Serie A,21
-2027-01-24T11:30:00Z,ACF Fiorentina,US Sassuolo Calcio,Serie A,21
+2027-01-24T11:30:00Z,Genoa CFC,Parma Calcio 1913,Serie A,21
 2027-01-24T14:00:00Z,Como 1907,SSC Napoli,Serie A,21
 2027-01-24T17:00:00Z,Frosinone Calcio,AC Milan,Serie A,21
 2027-01-24T19:45:00Z,Juventus FC,Cagliari Calcio,Serie A,21
