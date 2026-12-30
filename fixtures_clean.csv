@@ -1,7 +1,4 @@
 Date,Time,Home_Team,Away_Team,Competition,Matchweek
-2026-12-29,19:30,Hull City AFC,Leeds,Premier League,18
-2026-12-29,19:30,Tottenham,Brighton,Premier League,18
-2026-12-29,20:15,Everton,Manchester City,Premier League,18
 2026-12-30,19:30,Fulham,Arsenal,Premier League,18
 2026-12-30,19:30,Coventry City FC,Brentford,Premier League,18
 2026-12-30,19:30,Newcastle,Nott'm Forest,Premier League,18
@@ -629,16 +626,16 @@ Date,Time,Home_Team,Away_Team,Competition,Matchweek
 2027-01-10,17:30,Athletic Club,Villarreal,La Liga,19
 2027-01-10,20:00,Osasuna,Barcelona,La Liga,19
 2027-01-11,20:00,Sevilla,Celta,La Liga,19
-2027-01-17,00:00,Málaga CF,Real Madrid,La Liga,20
-2027-01-17,00:00,Barcelona,Elche,La Liga,20
-2027-01-17,00:00,Villarreal,Alaves,La Liga,20
-2027-01-17,00:00,Real Racing Club de Santander,Osasuna,La Liga,20
-2027-01-17,00:00,Levante,Espanol,La Liga,20
-2027-01-17,00:00,Celta,Valencia,La Liga,20
-2027-01-17,00:00,Getafe,Athletic Club,La Liga,20
-2027-01-17,00:00,Vallecano,Sevilla,La Liga,20
-2027-01-17,00:00,Betis,RC Deportivo La Coruña,La Liga,20
-2027-01-17,00:00,Ath Madrid,Sociedad,La Liga,20
+2027-01-15,20:00,Levante,Espanol,La Liga,20
+2027-01-16,13:00,Villarreal,Alaves,La Liga,20
+2027-01-16,15:15,Ath Madrid,Sociedad,La Liga,20
+2027-01-16,17:30,Betis,RC Deportivo La Coruña,La Liga,20
+2027-01-16,20:00,Málaga CF,Real Madrid,La Liga,20
+2027-01-17,13:00,Getafe,Athletic Club,La Liga,20
+2027-01-17,15:15,Barcelona,Elche,La Liga,20
+2027-01-17,17:30,Vallecano,Sevilla,La Liga,20
+2027-01-17,20:00,Celta,Valencia,La Liga,20
+2027-01-18,20:00,Real Racing Club de Santander,Osasuna,La Liga,20
 2027-01-24,00:00,Real Madrid,Betis,La Liga,21
 2027-01-24,00:00,Getafe,Osasuna,La Liga,21
 2027-01-24,00:00,Valencia,Sevilla,La Liga,21

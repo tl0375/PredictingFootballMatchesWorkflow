@@ -1,7 +1,4 @@
 Date,Home Team,Away Team,Competition,Matchweek
-2026-12-29T19:30:00Z,Hull City AFC,Leeds United FC,Premier League,18
-2026-12-29T19:30:00Z,Tottenham Hotspur FC,Brighton & Hove Albion FC,Premier League,18
-2026-12-29T20:15:00Z,Everton FC,Manchester City FC,Premier League,18
 2026-12-30T19:30:00Z,Fulham FC,Arsenal FC,Premier League,18
 2026-12-30T19:30:00Z,Coventry City FC,Brentford FC,Premier League,18
 2026-12-30T19:30:00Z,Newcastle United FC,Nottingham Forest FC,Premier League,18
@@ -629,16 +626,16 @@ Date,Home Team,Away Team,Competition,Matchweek
 2027-01-10T17:30:00Z,Athletic Club,Villarreal CF,La Liga,19
 2027-01-10T20:00:00Z,CA Osasuna,FC Barcelona,La Liga,19
 2027-01-11T20:00:00Z,Sevilla FC,RC Celta de Vigo,La Liga,19
-2027-01-17T00:00:00Z,Málaga CF,Real Madrid CF,La Liga,20
-2027-01-17T00:00:00Z,FC Barcelona,Elche CF,La Liga,20
-2027-01-17T00:00:00Z,Villarreal CF,Deportivo Alavés,La Liga,20
-2027-01-17T00:00:00Z,Real Racing Club de Santander,CA Osasuna,La Liga,20
-2027-01-17T00:00:00Z,Levante UD,RCD Espanyol de Barcelona,La Liga,20
-2027-01-17T00:00:00Z,RC Celta de Vigo,Valencia CF,La Liga,20
-2027-01-17T00:00:00Z,Getafe CF,Athletic Club,La Liga,20
-2027-01-17T00:00:00Z,Rayo Vallecano de Madrid,Sevilla FC,La Liga,20
-2027-01-17T00:00:00Z,Real Betis Balompié,RC Deportivo La Coruña,La Liga,20
-2027-01-17T00:00:00Z,Club Atlético de Madrid,Real Sociedad de Fútbol,La Liga,20
+2027-01-15T20:00:00Z,Levante UD,RCD Espanyol de Barcelona,La Liga,20
+2027-01-16T13:00:00Z,Villarreal CF,Deportivo Alavés,La Liga,20
+2027-01-16T15:15:00Z,Club Atlético de Madrid,Real Sociedad de Fútbol,La Liga,20
+2027-01-16T17:30:00Z,Real Betis Balompié,RC Deportivo La Coruña,La Liga,20
+2027-01-16T20:00:00Z,Málaga CF,Real Madrid CF,La Liga,20
+2027-01-17T13:00:00Z,Getafe CF,Athletic Club,La Liga,20
+2027-01-17T15:15:00Z,FC Barcelona,Elche CF,La Liga,20
+2027-01-17T17:30:00Z,Rayo Vallecano de Madrid,Sevilla FC,La Liga,20
+2027-01-17T20:00:00Z,RC Celta de Vigo,Valencia CF,La Liga,20
+2027-01-18T20:00:00Z,Real Racing Club de Santander,CA Osasuna,La Liga,20
 2027-01-24T00:00:00Z,Real Madrid CF,Real Betis Balompié,La Liga,21
 2027-01-24T00:00:00Z,Getafe CF,CA Osasuna,La Liga,21
 2027-01-24T00:00:00Z,Valencia CF,Sevilla FC,La Liga,21
